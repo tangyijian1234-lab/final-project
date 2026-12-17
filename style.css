@@ -1,0 +1,241 @@
+/* Abel by Matthew Desmond. The font license is in the fonts folder. */
+@font-face {
+  font-family: Abel;
+  src: url("fonts/abel-regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+body {
+  width: 90%;
+  max-width: 82rem;
+  margin: 0 auto;
+  background-color: #fcfbf8;
+  color: #202321;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  margin: 0 0 0.6em;
+}
+
+h1 {
+  font-size: 2.4rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+p {
+  font-family: Arial, sans-serif;
+  font-size: 1.06rem;
+  line-height: 1.65;
+  max-width: 44rem;
+  margin: 0 0 1.4rem;
+}
+
+a:link {
+  color: #204d49;
+}
+
+a:visited {
+  color: #57435c;
+}
+
+a:hover {
+  color: #974415;
+}
+
+a:active {
+  color: #84212d;
+}
+
+a, button {
+  text-underline-offset: 0.3em;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #13679a;
+  outline-offset: 5px;
+}
+
+/* The navigation moves below the name on small screens. */
+header {
+  padding: 1.6rem 0;
+}
+
+.name {
+  font-family: Georgia, serif;
+  font-size: 1.65rem;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+.name span {
+  color: #52635e;
+  font-style: italic;
+}
+
+nav, footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+}
+
+nav a {
+  padding: 0.4rem 0;
+}
+
+header a:link, header a:visited {
+  color: #202321;
+  text-decoration: none;
+}
+
+header a[aria-current], header a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.5em;
+}
+
+header a:active {
+  color: #84212d;
+}
+
+.sections {
+  border-bottom: 1px solid #bfc5bf;
+  padding-bottom: 1.5rem;
+}
+
+figure {
+  margin: 0;
+}
+
+img, video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 0.65rem;
+  font-family: Abel, Arial, sans-serif;
+  font-size: 1.15rem;
+  color: #404a46;
+}
+
+.cover figcaption, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.cover figcaption {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+}
+
+.cover span {
+  font-family: Abel, Arial, sans-serif;
+  font-size: 1rem;
+}
+
+main > section, main > .columns {
+  margin-top: 2.8rem;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
+}
+
+button {
+  background-color: #204d49;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  padding: 0.8rem 1.2rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #123431;
+}
+
+#story {
+  margin-top: 1.2rem;
+}
+
+footer {
+  border-top: 1px solid #bfc5bf;
+  margin-top: 3rem;
+  padding: 1.6rem 0;
+}
+
+footer p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Two columns on larger screens. */
+@media (min-width: 48rem) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2.3rem 0;
+  }
+
+  .name {
+    font-size: 2.15rem;
+    margin: 0;
+  }
+
+  header nav {
+    gap: 2rem;
+  }
+
+  h1 {
+    font-size: 3.25rem;
+  }
+
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 4%;
+  }
+
+  .cover img {
+    aspect-ratio: 2.15 / 1;
+    object-fit: cover;
+    object-position: center 70%;
+  }
+
+  .cover figcaption {
+    font-size: 1.45rem;
+    margin-top: 1rem;
+  }
+
+  .cover span {
+    font-size: 1.2rem;
+  }
+
+  main > section, main > .columns {
+    margin-top: 4rem;
+  }
+
+  #architecture img {
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+  }
+
+  #quiet .columns, #light .columns, #temple .columns, #rose .columns {
+    align-items: center;
+  }
+}
